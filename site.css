@@ -94,6 +94,7 @@ h2 { font-size: clamp(26px, 3.4vw, 36px); line-height: 1.2; margin: 0 0 12px; }
 .price small { font-size: 16px; color: var(--muted); font-weight: 500; }
 .plan ul { margin: 18px 0 0; }
 .fine { color: var(--muted); font-size: 14px; margin-top: 22px; }
+.addons-title { margin: 36px 0 14px; font-size: 22px; }
 
 /* FAQ */
 details { background: var(--panel); border: 1px solid var(--line); border-radius: 14px; padding: 16px 20px; }
