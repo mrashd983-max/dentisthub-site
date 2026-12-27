@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Smile Studio is a professional 2D smile-design workspace for dental professionals, with case organization, Before/After comparison, and export.">
+  <meta name="theme-color" content="#123b3a">
+  <title>Smile Studio — Professional smile design</title>
+  <style>
+    :root{color-scheme:light;--ink:#173837;--muted:#586c6a;--deep:#123b3a;--teal:#147d73;--mint:#dff2e9;--paper:#f7f8f3;--white:#fff;--line:#dce5df;--gold:#b97a38}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;line-height:1.65}a{color:var(--teal);text-underline-offset:.2em}a:hover{color:var(--deep)}a:focus-visible{outline:3px solid #d3974d;outline-offset:4px}.skip{position:absolute;left:1rem;top:-6rem;background:var(--white);padding:.7rem 1rem;z-index:5}.skip:focus{top:1rem}.wrap{width:min(1120px,calc(100% - 40px));margin:auto}.top{background:rgba(247,248,243,.96);border-bottom:1px solid var(--line)}.nav{min-height:76px;display:flex;align-items:center;justify-content:space-between;gap:1rem}.brand{display:flex;align-items:center;gap:.7rem;color:var(--deep);text-decoration:none;font-weight:750;letter-spacing:-.02em}.mark{width:34px;height:34px;border:2px solid var(--teal);border-radius:50%;position:relative;display:inline-block;flex:none}.mark:after{content:"";position:absolute;left:7px;right:7px;bottom:8px;height:8px;border-bottom:2px solid var(--teal);border-radius:0 0 50% 50%}.navlinks{display:flex;gap:1.3rem;font-size:.92rem}.navlinks a{text-decoration:none;font-weight:600}.hero{padding:88px 0 76px;display:grid;grid-template-columns:1.15fr .85fr;gap:64px;align-items:center}.eyebrow{text-transform:uppercase;letter-spacing:.16em;color:var(--teal);font-size:.75rem;font-weight:800;margin:0 0 1rem}.hero h1{font-size:clamp(2.6rem,6vw,5.2rem);line-height:1.02;letter-spacing:-.055em;max-width:780px;margin:0 0 1.4rem;font-weight:720}.hero h1 span{color:var(--teal)}.lead{font-size:clamp(1.06rem,2vw,1.28rem);color:var(--muted);max-width:650px;margin:0 0 1.8rem}.actions{display:flex;gap:.8rem;flex-wrap:wrap}.button{display:inline-block;padding:.78rem 1.15rem;border-radius:999px;text-decoration:none;font-weight:700;border:1px solid var(--teal)}.button.primary{background:var(--deep);color:white;border-color:var(--deep)}.button.primary:hover{background:#205653}.button.secondary{background:transparent;color:var(--deep)}.concept-card{background:var(--deep);border-radius:32px;min-height:400px;padding:34px;color:white;position:relative;overflow:hidden;box-shadow:0 26px 60px rgba(18,59,58,.15)}.concept-card:before{content:"";position:absolute;width:330px;height:330px;border:1px solid rgba(223,242,233,.22);border-radius:50%;right:-110px;top:-90px}.concept-card:after{content:"";position:absolute;width:250px;height:250px;border:1px solid rgba(223,242,233,.15);border-radius:50%;left:-110px;bottom:-100px}.screen{background:#f8fbf7;color:var(--ink);border-radius:20px;padding:24px;position:relative;z-index:1;min-height:330px}.screen-top{display:flex;justify-content:space-between;align-items:center;font-size:.74rem;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);font-weight:800}.smile-visual{height:180px;margin:24px 0;border-radius:16px;background:linear-gradient(145deg,#e4eee5,#f8e9dc);display:grid;place-items:center}.smile-line{width:150px;height:72px;border-bottom:14px solid white;border-radius:0 0 80px 80px;box-shadow:0 8px 0 rgba(20,125,115,.12)}.compare{display:grid;grid-template-columns:1fr 1fr;gap:10px}.compare div{background:white;border:1px solid var(--line);padding:12px;border-radius:10px;font-size:.85rem}.compare span{display:block;color:var(--muted);font-size:.72rem;text-transform:uppercase;letter-spacing:.08em}.section{padding:72px 0}.section.alt{background:white;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}.section h2{font-size:clamp(2rem,4vw,3rem);letter-spacing:-.04em;line-height:1.12;margin:0 0 1rem}.section-intro{color:var(--muted);max-width:700px;margin:0 0 2.2rem}.features{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.feature{padding:26px 0;border-top:2px solid var(--mint)}.number{display:block;color:var(--teal);font-size:.78rem;font-weight:800;letter-spacing:.12em;margin-bottom:1.2rem}.feature h3{font-size:1.18rem;margin:0 0 .55rem}.feature p{color:var(--muted);margin:0}.pricing{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.price{border:1px solid var(--line);background:var(--paper);border-radius:20px;padding:28px;display:flex;flex-direction:column}.price.featured{border-color:var(--teal);box-shadow:inset 0 3px 0 var(--teal)}.price h3{margin:0;font-size:1.2rem}.amount{font-size:2.6rem;letter-spacing:-.05em;font-weight:730;margin:1rem 0 .2rem}.amount small{font-size:1rem;color:var(--muted);font-weight:500;letter-spacing:0}.price p{color:var(--muted);margin:.4rem 0 0}.price .tag{font-size:.72rem;letter-spacing:.1em;text-transform:uppercase;color:var(--teal);font-weight:800;margin-bottom:.5rem}.fineprint{font-size:.85rem;color:var(--muted);margin-top:1.4rem}.notice{border-left:4px solid var(--gold);background:#fff8eb;padding:24px 28px;border-radius:0 16px 16px 0;max-width:900px}.notice strong{display:block;margin-bottom:.35rem}.notice p{margin:0;color:#665642}.footer{padding:36px 0 44px;color:var(--muted);font-size:.9rem}.footer-row{display:flex;justify-content:space-between;align-items:center;gap:1rem;flex-wrap:wrap}.footer nav{display:flex;gap:1.2rem;flex-wrap:wrap}
+    @media(max-width:800px){.hero{grid-template-columns:1fr;gap:36px;padding:58px 0}.concept-card{min-height:0}.features,.pricing{grid-template-columns:1fr}.feature{padding:22px 0}.section{padding:54px 0}.nav{align-items:flex-start;padding:18px 0}.navlinks{gap:.8rem;font-size:.82rem;flex-wrap:wrap;justify-content:flex-end}.hero h1{max-width:600px}}
+    @media(max-width:480px){.wrap{width:min(100% - 28px,1120px)}.nav{flex-direction:column}.navlinks{justify-content:flex-start}.hero{padding-top:42px}.concept-card{padding:18px;border-radius:22px}.screen{padding:18px}.actions{flex-direction:column;align-items:stretch}.button{text-align:center}.notice{padding:20px}.section h2{font-size:2rem}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+  </style>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="top">
+    <div class="wrap nav">
+      <a class="brand" href="smile-studio.html" aria-label="Smile Studio home"><span class="mark" aria-hidden="true"></span>Smile Studio</a>
+      <nav class="navlinks" aria-label="Smile Studio pages">
+        <a href="smile-studio.html" aria-current="page">Overview</a>
+        <a href="smile-studio-support.html">Support</a>
+        <a href="smile-studio-privacy.html">Privacy</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    <div class="wrap hero">
+      <section>
+        <p class="eyebrow">For dental professionals</p>
+        <h1>Professional <span>smile design</span>, thoughtfully organized.</h1>
+        <p class="lead">A focused 2D workspace for creating smile concepts from authorized portraits, comparing possibilities with patients, and keeping every case organized on your device.</p>
+        <div class="actions">
+          <a class="button primary" href="#plans">View plans</a>
+          <a class="button secondary" href="smile-studio-support.html">Get support</a>
+        </div>
+      </section>
+      <aside class="concept-card" aria-label="Illustration of a Before and After smile concept">
+        <div class="screen">
+          <div class="screen-top"><span>Smile concept</span><span>2D design</span></div>
+          <div class="smile-visual" aria-hidden="true"><div class="smile-line"></div></div>
+          <div class="compare"><div><span>Before</span>Original portrait</div><div><span>After</span>Concept visualization</div></div>
+        </div>
+      </aside>
+    </div>
+    <section class="section alt" aria-labelledby="workflow-title">
+      <div class="wrap">
+        <p class="eyebrow">One calm workflow</p>
+        <h2 id="workflow-title">From portrait to patient conversation.</h2>
+        <p class="section-intro">Smile Studio keeps the clinical context quiet and the design workflow clear, on iPhone and iPad.</p>
+        <div class="features">
+          <article class="feature"><span class="number">01 · ORGANIZE</span><h3>Patients, cases, and designs</h3><p>Create a patient, group related cases, and keep alternative smile designs together. Your local workspace remains easy to navigate.</p></article>
+          <article class="feature"><span class="number">02 · DESIGN</span><h3>Portrait-based editing</h3><p>Import or capture an authorized portrait, prepare the smile area, and adjust the 2D concept with purpose-built editing controls.</p></article>
+          <article class="feature"><span class="number">03 · COMMUNICATE</span><h3>Compare and export</h3><p>Move between Before and After views, review the concept with your patient, and export a full-resolution PNG for your authorized workflow.</p></article>
+        </div>
+      </div>
+    </section>
+    <section class="section" id="plans" aria-labelledby="plans-title">
+      <div class="wrap">
+        <p class="eyebrow">Simple credit options</p>
+        <h2 id="plans-title">Choose the capacity you need.</h2>
+        <p class="section-intro">Purchases are processed by Apple. Prices below are in USD for the US App Store; your local storefront may show localized pricing.</p>
+        <div class="pricing">
+          <article class="price featured"><span class="tag">Auto-renewable subscription</span><h3>Monthly 17</h3><div class="amount">$30 <small>/ month</small></div><p>17 AI smile generations per Apple billing cycle. Renews automatically. Monthly credits do not roll over.</p></article>
+          <article class="price"><span class="tag">Auto-renewable subscription</span><h3>Monthly 10</h3><div class="amount">$20 <small>/ month</small></div><p>10 AI smile generations per Apple billing cycle. Renews automatically. Monthly credits do not roll over.</p></article>
+          <article class="price"><span class="tag">One-time consumable</span><h3>4 AI Credits</h3><div class="amount">$10 <small>one time</small></div><p>Four AI smile-generation credits. No expiry.</p></article>
+        </div>
+        <p class="fineprint">Subscriptions renew automatically unless cancelled at least 24 hours before renewal. Manage or cancel in your Apple account subscription settings. New purchases and AI generation require Sign in with Apple and service availability.</p>
+      </div>
+    </section>
+    <section class="section alt" aria-labelledby="concept-title">
+      <div class="wrap">
+        <div class="notice">
+          <strong id="concept-title">Concept visualization only.</strong>
+          <p>Not diagnosis, clinical treatment planning, or a prediction of treatment results. Clinical decisions remain the responsibility of the qualified dental professional. Use only portraits you are authorized to process.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="footer">
+    <div class="wrap footer-row">
+      <span>Smile Studio · Professional 2D smile design</span>
+      <nav aria-label="Footer"><a href="smile-studio-support.html">Support</a><a href="smile-studio-privacy.html">Privacy Policy</a><a href="mailto:support@dentisthub.net?subject=Smile%20Studio%20Support">Contact</a></nav>
+    </div>
+  </footer>
+</body>
+</html>
